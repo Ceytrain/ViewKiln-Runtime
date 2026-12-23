@@ -1,0 +1,12 @@
+[package]
+name = "viewkiln-rt"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-malloc no_std Rust / Embassy bindings for the frozen ViewKiln C99 engine"
+license = "Apache-2.0"
+
+[features]
+default = ["hmr"]
+# Disable default features (`default-features = false`) in production builds to strip HMR to 0 bytes
+hmr = []
+std = []

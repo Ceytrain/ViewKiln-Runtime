@@ -1,0 +1,82 @@
+{
+  "include_dirs": [
+    "include",
+    "."
+  ],
+  "modules": {
+    "asset": [
+      "src/asset/vk_blob.c",
+      "src/asset/vk_blob_source.c",
+      "src/asset/vk_bundle.c"
+    ],
+    "core": [
+      "src/core/vk_core.c",
+      "src/core/vk_snapshot.c",
+      "src/core/vk_event_dispatch.c",
+      "src/core/vk_hooks.c",
+      "src/core/vk_repaint.c"
+    ],
+    "scene": [
+      "src/scene/vk_scene.c",
+      "src/scene/vk_geometry.c",
+      "src/scene/vk_hit.c",
+      "src/scene/vk_dyn_tree.c"
+    ],
+    "render": [
+      "src/render/vk_geom3d.c",
+      "src/render/vk_render.c",
+      "src/render/vk_text.c",
+      "src/render/vk_visual.c",
+      "src/render/vk_paint.c"
+    ],
+    "motion": [
+      "src/motion/vk_animation.c",
+      "src/motion/vk_animator.c",
+      "src/motion/vk_motion.c"
+    ],
+    "interaction": [
+      "src/interaction/vk_state.c",
+      "src/interaction/vk_page.c",
+      "src/interaction/vk_pointer.c",
+      "src/interaction/vk_value.c",
+      "src/interaction/vk_range.c",
+      "src/interaction/vk_input.c",
+      "src/interaction/vk_text_edit.c",
+      "src/interaction/vk_chart.c",
+      "src/interaction/vk_effects.c"
+    ],
+    "vm": [
+      "src/vm/vk_behavior.c"
+    ],
+    "transport": [
+      "src/transport/vk_hmr.c"
+    ],
+    "workspace": [
+      "src/workspace/vk_workspace.c",
+      "src/workspace/vk_app.c",
+      "src/workspace/vk_device.c",
+      "src/workspace/vk_binding.c",
+      "src/workspace/vk_collection.c",
+      "src/workspace/vk_data_session.c",
+      "src/workspace/vk_host.c"
+    ]
+  },
+  "backends": {
+    "software": [
+      "backends/software/vk_backend_fb.c",
+      "backends/software/vk_backend_effects.c"
+    ],
+    "arm2d": [
+      "backends/arm2d/vk_backend_arm2d.c"
+    ],
+    "memory": [
+      "backends/memory/vk_backend_mem.c"
+    ],
+    "sdl": [
+      "backends/sdl/vk_backend_sdl.c"
+    ],
+    "wasm": [
+      "backends/wasm/vk_backend_wasm.c"
+    ]
+  }
+}
